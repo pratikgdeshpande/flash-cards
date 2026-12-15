@@ -1,0 +1,332 @@
+[
+  {
+    "title": "Array",
+    "description": "Stores elements in contiguous indexed positions.",
+    "access": "O(1)",
+    "search": "O(n)",
+    "insert": "O(n)",
+    "delete": "O(n)",
+    "space": "O(n)",
+    "uses": "Images, matrices, fixed-size records"
+  },
+  {
+    "title": "Dynamic array / vector",
+    "description": "An indexed array that resizes as elements are added or removed.",
+    "access": "O(1)",
+    "search": "O(n)",
+    "insert": "O(1) end*",
+    "delete": "O(1) end*",
+    "space": "O(n)",
+    "uses": "Lists, UI items, buffers"
+  },
+  {
+    "title": "Linked list (singly)",
+    "description": "A sequence of nodes, each pointing to the next node.",
+    "access": "O(n)",
+    "search": "O(n)",
+    "insert": "O(1)†",
+    "delete": "O(1)†",
+    "space": "O(n)",
+    "uses": "Frequent insertions/removals, simple queues"
+  },
+  {
+    "title": "Doubly linked list",
+    "description": "A sequence of nodes with links to both the previous and next nodes.",
+    "access": "O(n)",
+    "search": "O(n)",
+    "insert": "O(1)†",
+    "delete": "O(1)†",
+    "space": "O(n)",
+    "uses": "Browser history, LRU ordering"
+  },
+  {
+    "title": "Stack",
+    "description": "A last-in, first-out collection accessed at the top.",
+    "access": "Top O(1)",
+    "search": "O(n)",
+    "insert": "O(1)",
+    "delete": "O(1)",
+    "space": "O(n)",
+    "uses": "Calls, undo/redo, parsing"
+  },
+  {
+    "title": "Queue",
+    "description": "A first-in, first-out collection with items added at one end and removed at the other.",
+    "access": "Ends O(1)",
+    "search": "O(n)",
+    "insert": "O(1)",
+    "delete": "O(1)",
+    "space": "O(n)",
+    "uses": "Jobs, scheduling, requests"
+  },
+  {
+    "title": "Deque",
+    "description": "A double-ended queue that supports additions and removals at both ends.",
+    "access": "Ends O(1)",
+    "search": "O(n)",
+    "insert": "O(1) ends",
+    "delete": "O(1) ends",
+    "space": "O(n)",
+    "uses": "Sliding windows, work queues"
+  },
+  {
+    "title": "Circular buffer",
+    "description": "A fixed-capacity buffer whose positions wrap around to the beginning.",
+    "access": "O(1)",
+    "search": "O(n)",
+    "insert": "O(1)",
+    "delete": "O(1)",
+    "space": "O(capacity)",
+    "uses": "Audio streams, telemetry, logs"
+  },
+  {
+    "title": "Hash table / map",
+    "description": "Stores key–value pairs and uses a hash of each key to find its value.",
+    "access": "–",
+    "search": "O(1) avg.",
+    "insert": "O(1) avg.",
+    "delete": "O(1) avg.",
+    "space": "O(n)",
+    "uses": "Caches, indexes, deduplication"
+  },
+  {
+    "title": "Hash set",
+    "description": "Stores unique values using hashes for membership checks.",
+    "access": "–",
+    "search": "O(1) avg.",
+    "insert": "O(1) avg.",
+    "delete": "O(1) avg.",
+    "space": "O(n)",
+    "uses": "Membership, unique IDs, permissions"
+  },
+  {
+    "title": "Ordered map / set",
+    "description": "Stores keys in order, allowing ordered traversal and range operations.",
+    "access": "O(log n)",
+    "search": "O(log n)",
+    "insert": "O(log n)",
+    "delete": "O(log n)",
+    "space": "O(n)",
+    "uses": "Sorted keys, ranges, leaderboards"
+  },
+  {
+    "title": "Binary search tree",
+    "description": "A binary tree whose left and right subtrees order keys around each node.",
+    "access": "O(log n) avg.",
+    "search": "O(log n) avg.",
+    "insert": "O(log n) avg.",
+    "delete": "O(log n) avg.",
+    "space": "O(n)",
+    "uses": "Ordered data (if balanced)"
+  },
+  {
+    "title": "AVL tree",
+    "description": "A self-balancing binary search tree that maintains tight height balance.",
+    "access": "O(log n)",
+    "search": "O(log n)",
+    "insert": "O(log n)",
+    "delete": "O(log n)",
+    "space": "O(n)",
+    "uses": "Read-heavy ordered indexes"
+  },
+  {
+    "title": "Red-black tree",
+    "description": "A self-balancing binary search tree that uses color rules to limit its height.",
+    "access": "O(log n)",
+    "search": "O(log n)",
+    "insert": "O(log n)",
+    "delete": "O(log n)",
+    "space": "O(n)",
+    "uses": "Library ordered maps/sets"
+  },
+  {
+    "title": "B-tree / B+ tree",
+    "description": "A balanced multiway search tree that groups many keys in each node.",
+    "access": "O(log n)",
+    "search": "O(log n)",
+    "insert": "O(log n)",
+    "delete": "O(log n)",
+    "space": "O(n)",
+    "uses": "Database and filesystem indexes"
+  },
+  {
+    "title": "Binary heap",
+    "description": "A binary tree arranged so the highest- or lowest-priority item is at the root.",
+    "access": "Top O(1)",
+    "search": "O(n)",
+    "insert": "O(log n)",
+    "delete": "O(log n)",
+    "space": "O(n)",
+    "uses": "Priority queues, schedulers, Dijkstra"
+  },
+  {
+    "title": "Fibonacci heap",
+    "description": "A collection of heap-ordered trees designed for efficient amortized priority-queue operations.",
+    "access": "Min O(1)",
+    "search": "O(n)",
+    "insert": "O(1)*",
+    "delete": "O(log n)*",
+    "space": "O(n)",
+    "uses": "Theoretical graph algorithms"
+  },
+  {
+    "title": "Trie / prefix tree",
+    "description": "A tree that stores keys along paths so keys can share prefixes.",
+    "access": "O(k)",
+    "search": "O(k)",
+    "insert": "O(k)",
+    "delete": "O(k)",
+    "space": "O(chars)",
+    "uses": "Autocomplete, spell-check, routing"
+  },
+  {
+    "title": "Radix tree",
+    "description": "A compressed prefix tree that combines chains of single-child nodes.",
+    "access": "O(k)",
+    "search": "O(k)",
+    "insert": "O(k)",
+    "delete": "O(k)",
+    "space": "Low",
+    "uses": "IP routing, compact prefix lookup"
+  },
+  {
+    "title": "Suffix array",
+    "description": "An array of a text's suffix positions sorted in lexicographic order.",
+    "access": "–",
+    "search": "O(m log n)",
+    "insert": "Build O(n log n)",
+    "delete": "–",
+    "space": "O(n)",
+    "uses": "Text search, genomics"
+  },
+  {
+    "title": "Suffix tree",
+    "description": "A compressed tree representing the suffixes of a text.",
+    "access": "–",
+    "search": "O(m)",
+    "insert": "Build O(n)",
+    "delete": "–",
+    "space": "O(n)",
+    "uses": "Text processing, DNA matching"
+  },
+  {
+    "title": "Bloom filter",
+    "description": "A space-efficient probabilistic structure for checking whether an item may be present.",
+    "access": "–",
+    "search": "O(k)",
+    "insert": "O(k)",
+    "delete": "No delete",
+    "space": "O(m) bits",
+    "uses": "Fast absent checks before disk/cache lookup"
+  },
+  {
+    "title": "Bitset / bitmap",
+    "description": "Represents membership or flags as individual bits indexed by position.",
+    "access": "O(1)",
+    "search": "O(1)",
+    "insert": "O(1)",
+    "delete": "O(1)",
+    "space": "O(U) bits",
+    "uses": "Feature flags, compact sets, indexes"
+  },
+  {
+    "title": "Disjoint-set / union-find",
+    "description": "Tracks disjoint groups and supports finding and joining groups.",
+    "access": "–",
+    "search": "O(alpha(n))",
+    "insert": "O(alpha(n))",
+    "delete": "–",
+    "space": "O(n)",
+    "uses": "Connectivity, Kruskal's MST"
+  },
+  {
+    "title": "Graph: adjacency list",
+    "description": "Represents each vertex by a list of its neighboring vertices.",
+    "access": "–",
+    "search": "O(V + E)",
+    "insert": "O(1) edge",
+    "delete": "O(degree)",
+    "space": "O(V + E)",
+    "uses": "Social graphs, dependencies, maps"
+  },
+  {
+    "title": "Graph: adjacency matrix",
+    "description": "Represents edges using a matrix indexed by pairs of vertices.",
+    "access": "O(1) edge",
+    "search": "O(V²)",
+    "insert": "O(1) edge",
+    "delete": "O(1) edge",
+    "space": "O(V²)",
+    "uses": "Dense graphs, connectivity matrices"
+  },
+  {
+    "title": "Skip list",
+    "description": "An ordered linked structure with multiple levels that skip over elements.",
+    "access": "O(log n)*",
+    "search": "O(log n)*",
+    "insert": "O(log n)*",
+    "delete": "O(log n)*",
+    "space": "O(n)",
+    "uses": "Concurrent ordered stores, Redis sorted sets"
+  },
+  {
+    "title": "Interval tree",
+    "description": "An ordered tree that indexes intervals to find overlapping ranges.",
+    "access": "–",
+    "search": "O(log n + r)",
+    "insert": "O(log n)",
+    "delete": "O(log n)",
+    "space": "O(n)",
+    "uses": "Calendar conflicts, booking systems"
+  },
+  {
+    "title": "Segment tree",
+    "description": "A tree that summarizes intervals of an array for range queries and updates.",
+    "access": "O(log n)",
+    "search": "–",
+    "insert": "O(log n)",
+    "delete": "–",
+    "space": "O(n)–O(4n)",
+    "uses": "Range sums/minimums, analytics"
+  },
+  {
+    "title": "Fenwick tree / BIT",
+    "description": "A compact tree-based array for prefix aggregates and updates.",
+    "access": "O(log n)",
+    "search": "–",
+    "insert": "O(log n)",
+    "delete": "–",
+    "space": "O(n)",
+    "uses": "Frequency tables, cumulative metrics"
+  },
+  {
+    "title": "LRU cache",
+    "description": "A cache that evicts the least recently used item when it needs space.",
+    "access": "–",
+    "search": "O(1)",
+    "insert": "O(1)",
+    "delete": "O(1) evict",
+    "space": "O(capacity)",
+    "uses": "Browser, database, API caching"
+  },
+  {
+    "title": "Sparse matrix",
+    "description": "Stores predominantly empty or zero-valued matrix data compactly.",
+    "access": "Varies",
+    "search": "Varies",
+    "insert": "Varies",
+    "delete": "Varies",
+    "space": "O(non-zero)",
+    "uses": "Scientific computing, recommenders"
+  },
+  {
+    "title": "Matrix / 2D array",
+    "description": "A two-dimensional collection of values indexed by row and column.",
+    "access": "O(1)",
+    "search": "O(rows × cols)",
+    "insert": "O(1)",
+    "delete": "O(1)",
+    "space": "O(rows × cols)",
+    "uses": "Images, grids, linear algebra"
+  }
+]
